@@ -1,0 +1,50 @@
+{
+  "name": "學得快 | 國高中108課綱全科題庫",
+  "short_name": "學得快",
+  "description": "專為國高中108課綱設計的全科免費線上題庫，支援國中會考與高中學測複習、重點筆記、智慧錯題本與全台每週排行榜。",
+  "id": "/learn5/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f3eb",
+  "theme_color": "#f8f3eb",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "./pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "今日搶救錯題",
+      "short_name": "搶救錯題",
+      "description": "立即開啟 FSRS-5 記憶曲線到期錯題複習",
+      "url": "./?tab=reinforce",
+      "icons": [{ "src": "./pwa-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "快速開始刷題",
+      "short_name": "開始刷題",
+      "description": "進入 108 課綱全科題庫練題模式",
+      "url": "./?tab=quiz",
+      "icons": [{ "src": "./pwa-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "學習進度與分析",
+      "short_name": "進度分析",
+      "description": "查看課綱單元掌握度與弱點診斷表",
+      "url": "./?tab=progress",
+      "icons": [{ "src": "./pwa-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
